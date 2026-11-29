@@ -26,6 +26,15 @@ $wrap: 800px;
   object-fit: cover;
 }
 
+.feature-image[data-fit="contain"] {
+  aspect-ratio: auto;
+}
+
+.feature-image[data-fit="contain"] img {
+  height: auto;
+  object-fit: contain;
+}
+
 .feature-text {
   flex-grow: 1;
   display: flex;

@@ -7,50 +7,85 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-wrench" %}Research
 
-Our research focuses on developing and applying novel statistical and computational methodologies to tackle complex challenges in artificial intelligence, reinforcement learning, and dynamic real-world systems. We leverage large language models (LLMs), distributional reinforcement learning, spatio-temporal modeling, graph representation learning, and uncertainty quantification to gain deeper insights into automated statistical reasoning, optimize two-sided market equilibrium, ensure algorithmic robustness, improve off-policy evaluation, and enhance trustworthy AI.
+We develop benchmarks and AI assistants to advance statistical reasoning and data science. Our work examines how well large language models understand statistical concepts, construct research-level proofs, and carry out analyses on real-world data. Through StatEval, StatProver, and DataSciEval, we connect capability assessment with tools that support statistical research, placing particular emphasis on the reasoning processes behind model outputs.
 
 {% include section.html %}
 
+{% capture stateval_text %}
+*Evaluating Statistical Knowledge and Research-Level Reasoning*
 
+StatEval assesses the statistical capabilities of large language models across textbook problems and research-level proofs. It brings together 22,262 foundational tasks covering probability, statistics, and machine learning, alongside 84,179 proof tasks derived from 6,953 research papers.
+
+Its research tasks span three difficulty levels, allowing evaluation under different amounts of supporting context. For open-ended derivations, StatEval examines intermediate reasoning and accommodates valid alternative solutions, helping reveal where models succeed—and where their statistical reasoning breaks down.
+
+**22,262 foundational tasks · 84,179 research proof tasks · 3 difficulty levels**
+
+[Explore StatEval →](https://statai-lab.github.io/StatEval.github.io/)
+{% endcapture %}
+
+{% comment %}
+Original project figure: https://statai-lab.github.io/StatEval.github.io/images/overview.png
+{% endcomment %}
 {%
   include feature.html
-  image="images/research/ai-for-statistics.jpg"
-  title="AI for Statistics"
-  text="We investigate how statistical principles can enhance the reliability and interpretability of large language models, and conversely, how LLMs can be leveraged to advance statistical methodology. Our work includes developing benchmark datasets to evaluate and improve the statistical reasoning capabilities of LLMs ([StatEval](https://statai-lab.github.io/StatEval.github.io/)) and designing agentic systems for automated statistical reasoning ([StatProver](https://statprover.com/))."
+  image="images/research/stateval-overview.png"
+  image_alt="StatEval benchmark overview showing foundational and research datasets, task construction, and evaluation applications"
+  image_fit="contain"
+  link="images/research/stateval-overview.png"
+  title="StatEval"
+  text=stateval_text
 %}
 
 {% include section.html %}
 
+{% capture statprover_text %}
+*An AI Assistant for Statistical Proof Development*
+
+StatProver helps researchers develop statistical proofs through a structured workflow: clarifying assumptions, finding relevant references, planning an argument, drafting derivations, and diagnosing errors.
+
+Drawing on research problems from StatEval, it uses retrieved proof strategies to refine the argument’s structure and historical error examples to guide targeted corrections. Researchers can review and intervene at key stages, including problem formulation, reference selection, and revision. The system supports both automated execution and interactive proof development, producing proofs in LaTeX for further review and refinement.
+
+**Reference retrieval · Proof planning · Error diagnosis and correction**
+
+[Explore StatProver →](https://huggingface.co/spaces/StatAILab/StatProver) · [Project Details →](https://huggingface.co/datasets/StatAILab/StatProver)
+{% endcapture %}
+
+{% comment %}
+Original project figure: https://raw.githubusercontent.com/StatAI-Lab/StatProver_doc/main/figs/StatProver.png
+{% endcomment %}
 {%
   include feature.html
-  image="images/research/rl-methodology-theory.jpg"
-  title="Methodology and Theory of Reinforcement Learning"
-  text="We develop rigorous methodological and theoretical foundations for reinforcement learning, focusing on distributional RL, off-policy evaluation, robustness under distribution shift, and sample-efficient learning. Our representative works include the design and analysis of quantile-based distributional reinforcement learning ([NeurIPS 2020](/assets/publications/NeurIPS-2020.pdf); [IJCAI 2021](/assets/publications/IJCAI21.pdf); [IEEE TNNLS 2024](/assets/publications/Monotonic_Quantile_Network_for_Worst-Case_Offline_Reinforcement_Learning.pdf); [ICML 2023](/assets/publications/ICML2023a.pdf)), theoretical studies of reinforcement learning in both online and offline settings ([JASA 2026](/assets/publications/JASA2026.pdf); [JASA2024](/assets/publications/JASA2024.pdf); [JMLR2023](/assets/publications/JMLR2023.pdf)) and off-policy evaluation in confounded environments ([NeurIPS2024](/assets/publications/NIPS2024.pdf), [NeurIPS2025](/assets/publications/NIPS2025.pdf))"
+  image="images/research/statprover-pipeline.png"
+  image_alt="StatProver workflow for reference retrieval, proof framework refinement, proof generation, and targeted self-correction"
+  image_fit="contain"
+  link="images/research/statprover-pipeline.png"
+  title="StatProver"
+  text=statprover_text
 %}
 
 {% include section.html %}
 
+{% capture datascieval_text %}
+*Evaluating AI Across Data Science Theory and Practice*
+
+DataSciEval evaluates large language models and AI agents across theoretical reasoning and practical data analysis. Jointly developed by StatAI Lab at Shanghai University of Finance and Economics and CMFAI at The Hong Kong Polytechnic University, it brings together StatEval and DSAEval in two complementary tracks: Theory & Methods and Applications.
+
+The benchmark includes 1,900 theory and methods test tasks and 641 application tasks across 285 real-world datasets. Its evaluation examines theoretical reasoning, analytical code, and final results, helping identify gaps between solving structured problems and completing end-to-end data science workflows.
+
+**1,900 theory and methods test tasks · 641 application tasks · 285 datasets**
+
+[Explore DataSciEval →](https://huggingface.co/spaces/StatAILab/DataSciEval) · [Benchmark Details →](https://statailab-datascieval.static.hf.space/index.html)
+{% endcapture %}
+
+{% comment %}
+Original project figure: https://statailab-datascieval.static.hf.space/images/unified_evaluation.svg?v=20260720layout
+{% endcomment %}
 {%
   include feature.html
-  image="images/research/two-sided-market.jpg"
-  title="Two-Sided Market and Spatio-temporal System"
-  text="We apply advanced machine learning methods to optimize complex real-world dynamic two-sided platforms. By integrating statistics, optimization, and reinforcement learning, we address challenges in ride-sharing equilibrium, recommendation systems, and spatio-temporal forecasting. Our representative work includes quantifying supply–demand equilibrium ([JASA2021](/assets/publications/JASA2021.pdf)), spatio-temporal prediction and policy optimization ([JCGS2026](/assets/publications/JCGS接收.pdf), [ICDM2021](/assets/publications/ICDM2021.pdf)), and constrained policy optimization for recommendation systems ([KDD2022](/assets/publications/MDP2Forest.pdf))."
-%}
-
-{% include section.html %}
-
-{%
-  include feature.html
-  image="images/research/uncertainty-quantification.jpg"
-  title="Uncertainty Quantification"
-  text="Reliable AI requires principled uncertainty assessment. We develop statistically grounded methods for understanding uncertainty, reliability, and distributional behavior in modern learning systems. Our work includes robust statistical prediction and influence-based model assessment [ICLR2025](/assets/publications/ICLR2025.pdf), trustworthy large language models [EACL2026](/assets/publications/2026.eacl-long.161.pdf), and adversarial learning of reinforcement learning system [ICML2023](/assets/publications/ICLR2023.pdf)."
-%}
-
-{% include section.html %}
-
-{%
-  include feature.html
-  image="images/research/graph-network-analysis.jpg"
-  title="Graph Representation Learning"
-  text="Graph-structured data is ubiquitous in modern machine learning, motivating the development of specialized statistical methods. We take the first step toward diffusion models for graph-structured data by proposing directional diffusion models with anisotropic, data-dependent noise, which preserve semantically meaningful representations ([NeurIPS2023](assets/publications/NeurIPS2023a.pdf)). In graph-based semi-supervised settings, where labeled nodes are often non-randomly missing, we further propose GNM (Graph-based joint model with Nonignorable Missingness), which jointly models the graph structure and corrects sampling bias ([NeurIPS2019](/assets/publications/NeurIPS-2019.pdf))."
+  image="images/research/datascieval-evaluation.svg"
+  image_alt="DataSciEval evaluation framework showing evidence collection, process verification, and scoring for theory and application tracks"
+  image_fit="contain"
+  link="images/research/datascieval-evaluation.svg"
+  title="DataSciEval"
+  text=datascieval_text
 %}

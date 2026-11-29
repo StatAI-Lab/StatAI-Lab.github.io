@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="650" viewBox="0 0 1560 650">
+<rect width="1560" height="650" fill="#f8fafc"/>
+<text x="55" y="62" fill="#14213d" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="850">Unified Three-Stage Evaluation</text>
+<text x="55" y="98" fill="#647087" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Both tracks collect task evidence, verify the solution process, and aggregate interpretable dimensions.</text>
+<rect x="45" y="135" width="450" height="395" rx="14" fill="#ffffff" stroke="#d7dfe7" stroke-width="2"/>
+<circle cx="97" cy="190" r="23" fill="#314b68"/>
+<text x="97" y="198" text-anchor="middle" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="850">1</text>
+<text x="137" y="199" fill="#14213d" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" font-weight="850">Collect Evidence</text>
+<line x1="75" y1="224" x2="465" y2="224" stroke="#e1e6eb"/>
+<text x="79" y="262" fill="#314b68" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="850" letter-spacing="0.5">TRACK 01</text>
+<text x="79" y="291" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">Answer, derivation, proof, and final conclusion</text>
+<text x="79" y="344" fill="#314b68" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="850" letter-spacing="0.5">TRACK 02</text>
+<text x="79" y="373" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">Reasoning summary, executed notebook, and report</text>
+<text x="79" y="426" fill="#314b68" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="850" letter-spacing="0.5">OUTPUT</text>
+<text x="79" y="455" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">Preserve intermediate and final artifacts</text>
+<line x1="505" y1="332" x2="575" y2="332" stroke="#9aa7b5" stroke-width="2.5"/>
+<polygon points="575,332 560,324 560,340" fill="#9aa7b5"/>
+<rect x="545" y="135" width="450" height="395" rx="14" fill="#ffffff" stroke="#d7dfe7" stroke-width="2"/>
+<circle cx="597" cy="190" r="23" fill="#314b68"/>
+<text x="597" y="198" text-anchor="middle" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="850">2</text>
+<text x="637" y="199" fill="#14213d" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" font-weight="850">Verify the Process</text>
+<line x1="575" y1="224" x2="965" y2="224" stroke="#e1e6eb"/>
+<text x="579" y="262" fill="#314b68" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="850" letter-spacing="0.5">REFERENCE CHECK</text>
+<text x="579" y="291" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">Compare with the reference strategy or</text>
+<text x="579" y="316" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">recognize an alternative valid solution path</text>
+<text x="579" y="344" fill="#314b68" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="850" letter-spacing="0.5">PROCESS CHECK</text>
+<text x="579" y="373" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">Inspect logic, methodology, code execution,</text>
+<text x="579" y="398" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">and the correctness of intermediate results</text>
+<text x="579" y="426" fill="#314b68" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="850" letter-spacing="0.5">PARTIAL CREDIT</text>
+<text x="579" y="455" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">Credit verified components rather than</text>
+<text x="579" y="480" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">using final-answer matching alone</text>
+<line x1="1005" y1="332" x2="1075" y2="332" stroke="#9aa7b5" stroke-width="2.5"/>
+<polygon points="1075,332 1060,324 1060,340" fill="#9aa7b5"/>
+<rect x="1045" y="135" width="450" height="395" rx="14" fill="#ffffff" stroke="#d7dfe7" stroke-width="2"/>
+<circle cx="1097" cy="190" r="23" fill="#314b68"/>
+<text x="1097" y="198" text-anchor="middle" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="850">3</text>
+<text x="1137" y="199" fill="#14213d" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" font-weight="850">Score and Aggregate</text>
+<line x1="1075" y1="224" x2="1465" y2="224" stroke="#e1e6eb"/>
+<text x="1079" y="262" fill="#314b68" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="850" letter-spacing="0.5">TRACK 01</text>
+<text x="1079" y="291" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">Logical coherence, technical precision,</text>
+<text x="1079" y="316" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">and terminal accuracy</text>
+<text x="1079" y="344" fill="#314b68" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="850" letter-spacing="0.5">TRACK 02</text>
+<text x="1079" y="373" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">Reasoning quality, code correctness,</text>
+<text x="1079" y="398" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">and final analytical result</text>
+<text x="1079" y="426" fill="#314b68" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="850" letter-spacing="0.5">REPORTING</text>
+<text x="1079" y="455" fill="#3e4a5e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5" font-weight="500">Normalize and report scores on a 0-100 scale</text>
+<line x1="300" y1="578" x2="1260" y2="578" stroke="#d7dfe7"/>
+<text x="780" y="615" text-anchor="middle" fill="#314b68" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="800">Outcome: comparable, process-aware scores that support multiple valid solution paths</text>
+</svg>
