@@ -4,8 +4,6 @@
 
 StatAI Lab, led by Dr. Fan Zhou at Shanghai University of Finance and Economics, focuses on the **deep integration of artificial intelligence and statistics**. Our research explores how statistical principles can enhance the interpretability and uncertainty quantification of AI systems, while also investigating how modern AI can advance statistical reasoning and data analysis.
 
-StatAI Lab 是上海财经大学统计与数据科学学院[周帆（Fan Zhou）](https://mlzxzhou.github.io/)老师的课题组，研究统计学与人工智能的交叉问题。
-
 {%
   include button.html
   type="github"
