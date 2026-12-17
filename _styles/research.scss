@@ -1,0 +1,44 @@
+---
+---
+
+main:has(#research) {
+  h2 {
+    padding-right: 1.5em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-align: left;
+  }
+
+  .feature-text a:has(em) {
+    white-space: nowrap;
+  }
+
+  .feature {
+    // Let the paragraph use the full width below the illustration in narrow panes.
+    @media (min-width: 540px) and (max-width: 900px) {
+      display: flow-root;
+      margin: 18px 0;
+
+      .feature-image {
+        float: left;
+        width: 40%;
+        margin: 4px 20px 10px 0;
+      }
+
+      .feature-text {
+        display: block;
+
+        p + p {
+          margin-top: 10px;
+        }
+      }
+    }
+
+    @media (max-width: 539px) {
+      gap: 16px;
+      margin: 16px 0;
+    }
+  }
+}

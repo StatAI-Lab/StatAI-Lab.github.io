@@ -72,3 +72,4 @@ exclude:
   - README.md
   - LICENSE.md
   - CITATION.cff
+  - research/index_old.md
