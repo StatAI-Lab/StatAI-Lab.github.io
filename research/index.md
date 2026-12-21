@@ -34,7 +34,7 @@ In [StatProver](https://huggingface.co/spaces/StatAILab/StatProver), our **AI fo
 ## Methodology and Theory of Reinforcement Learning
 
 {% capture rl_text %}
-We study how agents estimate future returns and evaluate new policies from past decisions.
+We study the statistical foundations of reinforcement learning, focusing on error propagation in value estimation, the distribution of returns, and off-policy evaluation.
 
 We analyze how errors propagate in fitted Q-iteration with dependent data (Feng et al., [*JMLR* 2023](/assets/publications/JMLR2023.pdf)). In **distributional reinforcement learning**, we study how to prevent quantile crossing (Zhou et al., [*NeurIPS* 2020](/assets/publications/NeurIPS-2020.pdf)), guide exploration using quantiles (Zhou et al., [*IJCAI* 2021](/assets/publications/IJCAI21.pdf)), and control estimation variance (Kuang et al., [*ICML* 2023](/assets/publications/ICML2023a.pdf)).
 
@@ -77,8 +77,6 @@ We use these patterns to design dispatch policies that account for driver earnin
 We study how the composition of a dataset affects the reliability of a model’s predictions and how to account for uncertainty when comparing decisions.
 
 We use **influence measures** to estimate how adding or removing a training example might change a model’s performance on new data. This helps us identify which observations to retain and which additional examples might improve prediction (Yu et al., [*ICLR* 2025](/assets/publications/ICLR2025.pdf)). In distributional reinforcement learning, we use these measures to examine how sensitive a policy is to changes in state observations or policy parameters (Sui et al., [*ICML* 2023](/assets/publications/ICML2023b.pdf)). We also use first-order local influence to assess how sensitive large language models and vision-language models are to small changes in their inputs or parameters (Dai et al., [*EACL* 2026](/assets/publications/2026.eacl-long.161.pdf)).
-
-In sequential decision problems, we also estimate the lower tail of the return distribution to compare how policies might perform under unfavorable conditions (Bai et al., [*IEEE TNNLS* 2024](/assets/publications/Monotonic_Quantile_Network_for_Worst-Case_Offline_Reinforcement_Learning.pdf)).
 {% endcapture %}
 
 {%
