@@ -1,6 +1,16 @@
 ---
 ---
 
+@each $style in normal, italic {
+  @font-face {
+    font-family: "Source Sans 3";
+    src: url("../assets/fonts/source-sans-3/source-sans-3-latin-wght-#{$style}.woff2") format("woff2");
+    font-style: $style;
+    font-weight: 200 900;
+    font-display: swap;
+  }
+}
+
 main:has(#research) {
   h2 {
     padding-right: 1.5em;
@@ -11,8 +21,30 @@ main:has(#research) {
     text-align: left;
   }
 
-  .feature-text a:has(em) {
-    white-space: nowrap;
+  .feature-text {
+    font-family: "Source Sans 3", var(--body);
+    font-size: 1rem;
+    font-weight: 375;
+
+    p {
+      line-height: 1.48;
+    }
+
+    a {
+      font-weight: 425;
+      text-underline-offset: 0.12em;
+      text-decoration-thickness: 1px;
+
+      &:has(em) {
+        white-space: nowrap;
+      }
+    }
+
+    @media (max-width: 539px) {
+      p {
+        line-height: 1.58;
+      }
+    }
   }
 
   .feature {
@@ -29,10 +61,6 @@ main:has(#research) {
 
       .feature-text {
         display: block;
-
-        p + p {
-          margin-top: 10px;
-        }
       }
     }
 

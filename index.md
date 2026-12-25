@@ -14,17 +14,17 @@ StatAI Lab, led by Dr. Fan Zhou at Shanghai University of Finance and Economics,
 {% include section.html %}
 ## Our Research Focus
 
-Our research integrates statistical principles with deep learning and reinforcement learning to build theoretical foundations for AI models and develop practical AI algorithms. We focus on developing reliable methods to ensure robust decision-making, interpretability, and reliable uncertainty quantification in modern AI systems.
+We integrate statistical principles with foundation models, deep learning, and reinforcement learning to build theoretical foundations and practical algorithms for scientific reasoning, robust decision-making, interpretability, and uncertainty quantification.
 
-+ **LLM Benchmark and AI4S Agent**: We connect foundation models with statistical inference by developing benchmark datasets to evaluate and enhance the statistical reasoning capabilities of large language models, and by designing agentic systems for automated statistical reasoning, including AI agents that assist in theorem proving. More broadly, we use statistical principles to improve the reliability, security, and interpretability of LLMs.
++ **AI for Science**: We build process-aware benchmarks (StatEval, DataSciEval) to evaluate large language models across statistical theory and real-world data analysis, and design agentic systems for automated scientific discovery, including the proof assistant StatProver and LLM-based data agents.
 
-+ **Methodology and Theory of Reinforcement Learning**: We develop both theoretical foundations and practical methodologies for RL, focusing on error analysis and variance control in deep reinforcement learning, as well as principled distributional modeling of rewards; our work addresses challenges such as data dependence in offline settings and the validity of quantile-based representations, enabling statistically robust policy evaluation, consistent value estimation, and reliable decision-making under distribution shifts.
++ **Methodology and Theory of Reinforcement Learning**: We develop statistical theory and methods for sequential decision-making, spanning distributional reinforcement learning (quantile networks, variance control, and adversarial learning), distributional and deconfounded off-policy evaluation, robust trust-region optimization, and deep nonparametric theory for dependent data.
 
-+ **Two-Sided Market and Spatio-temporal System**: We develop data-driven models and decision frameworks for dynamic two-sided markets, including supply–demand equilibrium metics, reinforcement learning based matching policy, and a suite of A/B testing methods. These approaches enable efficient matching, robust policy evaluation, and improved system performance in complex, time-evolving environments.
++ **Two-Sided Market and Spatio-temporal System**: We develop statistical models, decision algorithms, and A/B testing frameworks for dynamic two-sided markets and spatio-temporal systems, covering supply–demand equilibrium metrics, fine-grained spatio-temporal prediction, RL-based dispatching and recommendation, and marketplace experimentation.
 
-+ **Uncertainty Quantification**: Reliable AI requires principled uncertainty assessment. We develop statistically grounded methods for understanding uncertainty, reliability, and distributional behavior in modern learning systems, with applications ranging from robust statistical prediction and influence-based model assessment to trustworthy large language models and quantile-based learning for sequential decision-making.
++ **Uncertainty Quantification of AI Systems**: We develop statistical methods to quantify uncertainty and diagnose reliability in modern AI, including variance-aware reward modeling and vulnerability analysis for trustworthy LLMs, influence-based sensitivity diagnostics and robust prediction, and variance control in distributional reinforcement learning.
 
-+ **Graph Representation Learning**: Since network data is everywhere, we develop novel statistical methods for complex graph structures. Our work includes creating diffusion-based representation learning and addressing semi-supervised learning challenges with non-ignorable missing data.
++ **Graph Representation Learning**: We develop statistical and generative methods for complex network data, including directional diffusion models for unsupervised graph representation learning, semi-supervised learning under nonignorable missing data, and graph-based equilibrium analysis for dynamic networks.
 
 {%
   include button.html

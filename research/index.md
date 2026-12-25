@@ -11,14 +11,12 @@ Our research centers on how we learn from data and make decisions under uncertai
 
 {% include section.html %}
 
-## LLM Benchmark and AI4S Agent
+## AI for Science
 
 {% capture ai_text %}
-We study how **large language models (LLMs)** reason about statistics and how researchers can guide AI agents through a proof or a data analysis.
-
-With [StatEval](https://statai-lab.github.io/StatEval.github.io/), we examine whether each step of a proof follows from the stated assumptions, allowing for different ways to establish the same result. [DataSciEval](https://huggingface.co/spaces/StatAILab/DataSciEval) extends this approach to data analysis. We assess whether the chosen method fits the data, whether the code implements that method, and whether the results support the conclusions.
-
-In [StatProver](https://huggingface.co/spaces/StatAILab/StatProver), our **AI for Science (AI4S)** project, researchers can clarify assumptions and revise a proposed proof outline before the agent develops the argument in detail.
+We develop benchmarks, evaluation frameworks, and agentic AI systems to advance scientific reasoning and statistical discovery.
+A major focus is rigorous, process-aware evaluation of large language models (LLMs) and AI agents across statistics and data science. We built [StatEval](https://statai-lab.github.io/StatEval.github.io/) to assess foundational knowledge and research-level theorem proving (Lu et al., [*arXiv* 2025](https://arxiv.org/abs/2510.09517)), and jointly developed [DataSciEval](https://huggingface.co/spaces/StatAILab/DataSciEval) with PolyU to evaluate theoretical reasoning alongside real-world data analysis.
+Beyond benchmarking, our work includes [StatProver](https://huggingface.co/spaces/StatAILab/StatProver), an automated statistical proof assistant that helps clarify problems, retrieve relevant references, outline proof steps, and draft formal proofs.
 {% endcapture %}
 
 {%
@@ -34,11 +32,9 @@ In [StatProver](https://huggingface.co/spaces/StatAILab/StatProver), our **AI fo
 ## Methodology and Theory of Reinforcement Learning
 
 {% capture rl_text %}
-We study the statistical foundations of reinforcement learning, focusing on error propagation in value estimation, the distribution of returns, and off-policy evaluation.
-
-We analyze how errors propagate in fitted Q-iteration with dependent data (Feng et al., [*JMLR* 2023](/assets/publications/JMLR2023.pdf)). In **distributional reinforcement learning**, we study how to prevent quantile crossing (Zhou et al., [*NeurIPS* 2020](/assets/publications/NeurIPS-2020.pdf)), guide exploration using quantiles (Zhou et al., [*IJCAI* 2021](/assets/publications/IJCAI21.pdf)), and control estimation variance (Kuang et al., [*ICML* 2023](/assets/publications/ICML2023a.pdf)).
-
-For **off-policy evaluation**, we estimate return distributions using deep quantile process regression (Kuang et al., [*JASA* 2026](/assets/publications/JASA2026a.pdf)). We also model unobserved confounding across individuals and time (Yu et al., [*NeurIPS* 2024](/assets/publications/NIPS2024.pdf)) and examine how the decision horizon affects estimation error (Kuang et al., [*NeurIPS* 2025](/assets/publications/NIPS2025.pdf)).
+We develop statistical theory and methodology for reinforcement learning (RL) and sequential decision-making.
+A major focus is Distributional Reinforcement Learning (DRL), which models the full distribution of returns. We have developed principled techniques to address key DRL challenges, including non-crossing quantile regression (Zhou et al., [*NeurIPS* 2020](/assets/publications/NeurIPS-2020.pdf)), variance control (Kuang et al., [*ICML* 2023](/assets/publications/ICML2023a.pdf)), and adversarial distributional learning (Sui et al., [*ICML* 2023](/assets/publications/ICML2023b.pdf)).
+Beyond DRL, our work advances Off-Policy Evaluation (OPE) via deep quantile process regression (Kuang et al., [*JASA* 2026](/assets/publications/JASA2026a.pdf)) and causal deconfounding in confounded MDPs and POMDPs (Yu et al., [*NeurIPS* 2024](/assets/publications/NIPS2024.pdf) and Kuang et al., [*NeurIPS* 2025](/assets/publications/NIPS2025.pdf)). We also study robust trust-region policy optimization (Shi et al., [*JASA* 2024](/assets/publications/JASA2024.pdf)) and analyze deep nonparametric regression with dependent RL data (Feng et al., [*JMLR* 2023](/assets/publications/JMLR2023.pdf)).
 {% endcapture %}
 
 {%
@@ -54,11 +50,9 @@ For **off-policy evaluation**, we estimate return distributions using deep quant
 ## Two-Sided Market and Spatio-temporal System
 
 {% capture market_text %}
-In **two-sided markets**, we study how matching decisions affect the balance between supply and demand across locations and over time.
-
-On a ride-hailing platform, a trip meets demand in one neighborhood and changes where a driver will be available for the next request. We use graphs to measure local gaps between supply and demand (Zhou et al., [*JASA* 2021](/assets/publications/JASA2021.pdf)) and forecast trips between neighborhoods (Yang et al., [*JCGS* 2026](https://doi.org/10.1080/10618600.2026.2618112)).
-
-We use these patterns to design dispatch policies that account for driver earnings and future driver availability (Zhou et al., [*ICDM* 2021](/assets/publications/ICDM2021.pdf)). To compare policies in online experiments, we study how to assign treatments when earlier decisions can affect later outcomes (Li et al., [*NeurIPS* 2023](/assets/publications/NeurIPS2023b.pdf)).
+We develop statistical models, decision algorithms, and experimental methods for dynamic two-sided markets and spatio-temporal systems.
+A major focus is modeling and optimizing supply–demand dynamics on ride-sourcing platforms, including graph-based equilibrium metrics (Zhou et al., [*JASA* 2021](/assets/publications/JASA2021.pdf)), fine-grained spatio-temporal prediction of origin–destination matrices (Yang et al., [*JCGS* 2026](https://doi.org/10.1080/10618600.2026.2618112)), and multi-objective distributional reinforcement learning for large-scale order dispatching (Zhou et al., [*ICDM* 2021](/assets/publications/ICDM2021.pdf)).
+Beyond spatio-temporal modeling and matching, our work advances A/B testing and policy evaluation in marketplace settings through global average treatment effect estimation from aggregate data (Yu et al., [*STAI-X* 2026](/assets/publications/119_Global_Average_Treatment_E.pdf)) and optimal treatment allocation in sequential decision-making (Li et al., [*NeurIPS* 2023](/assets/publications/NeurIPS2023b.pdf)). We also study constrained multi-dimensional policy optimization for short-video recommendation with MDP2 Forest (Yu et al., [*KDD* 2022](/assets/publications/MDP2Forest.pdf)).
 {% endcapture %}
 
 {%
@@ -71,12 +65,12 @@ We use these patterns to design dispatch policies that account for driver earnin
 
 {% include section.html %}
 
-## Uncertainty Quantification
+## Uncertainty Quantification of AI Systems
 
 {% capture uncertainty_text %}
-We study how the composition of a dataset affects the reliability of a model’s predictions and how to account for uncertainty when comparing decisions.
-
-We use **influence measures** to estimate how adding or removing a training example might change a model’s performance on new data. This helps us identify which observations to retain and which additional examples might improve prediction (Yu et al., [*ICLR* 2025](/assets/publications/ICLR2025.pdf)). In distributional reinforcement learning, we use these measures to examine how sensitive a policy is to changes in state observations or policy parameters (Sui et al., [*ICML* 2023](/assets/publications/ICML2023b.pdf)). We also use first-order local influence to assess how sensitive large language models and vision-language models are to small changes in their inputs or parameters (Dai et al., [*EACL* 2026](/assets/publications/2026.eacl-long.161.pdf)).
+We develop statistically grounded methods to quantify uncertainty, assess reliability, and diagnose sensitivity in modern AI systems.
+A major focus is trustworthy large language models (LLMs), where we have developed variance-aware reward modeling with anchor guidance to account for reward uncertainty (Fang et al., [*STAI-X* 2026](/assets/publications/44_Variance_aware_Reward_Model.pdf)) and systematic frameworks for uncovering model vulnerabilities (Dai et al., [*EACL* 2026](/assets/publications/2026.eacl-long.161.pdf)).
+Beyond LLMs, we use statistical influence measures to diagnose fragile states, architectural instability, and sensitive parameters in distributional reinforcement learning (Sui et al., [*ICML* 2023](/assets/publications/ICML2023b.pdf)) and to enhance predictive performance in deep learning (Yu et al., [*ICLR* 2025](/assets/publications/ICLR2025.pdf)). Our work further extends uncertainty management to sequential decision-making through variance control in distributional reinforcement learning (Kuang et al., [*ICML* 2023](/assets/publications/ICML2023a.pdf)).
 {% endcapture %}
 
 {%
@@ -92,11 +86,9 @@ We use **influence measures** to estimate how adding or removing a training exam
 ## Graph Representation Learning
 
 {% capture graph_text %}
-We study how to learn representations of nodes from their connections in a network, particularly when labels are scarce or the labeled nodes are unrepresentative.
-
-In a network survey, for example, some groups may be less likely to respond than others. To account for this **nonresponse**, we jointly model the connections between people and the process that determines whose labels we observe (Zhou et al., [*NeurIPS* 2019](/assets/publications/NeurIPS-2019.pdf)).
-
-We also explore what the network structure alone can tell us. Our **directional diffusion** models use that structure to guide how noise is added during training. We examine which features of the network the resulting representations retain (Yang et al., [*NeurIPS* 2023](/assets/publications/NeurIPS2023a.pdf)).
+We develop statistical methods and generative models for complex graph and network data.
+A major focus is unsupervised graph representation learning via diffusion models, where we proposed Directional Diffusion Models (DDM) using data-dependent, directional forward noise to accommodate anisotropic graph structures and avoid rapid signal-to-noise decay (Yang et al., [*NeurIPS* 2023](/assets/publications/NeurIPS2023a.pdf)).
+In semi-supervised graph learning, we developed a joint modeling approach for nonignorable nonresponses (GNM) to address missing-not-at-random label bias within graph neural networks (Zhou et al., [*NeurIPS* 2019](/assets/publications/NeurIPS-2019.pdf)). Beyond representation learning and missing-data inference, our work applies graph-based equilibrium metrics (GEM) to evaluate dynamic supply–demand coherence on ride-sourcing platforms (Zhou et al., [*JASA* 2021](/assets/publications/JASA2021.pdf)).
 {% endcapture %}
 
 {%
